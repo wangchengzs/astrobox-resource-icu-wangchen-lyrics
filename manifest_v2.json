@@ -32,29 +32,29 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "7.1.25",
-      "file_name": "downloads/歌词本-手环端-v7.1.25.rpk",
-      "versionCode": 829
+      "version": "7.1.26",
+      "file_name": "downloads/歌词本-手环端-v7.1.26.rpk",
+      "versionCode": 830
     },
     "xmb10nfc": {
-      "version": "7.1.25",
-      "file_name": "downloads/歌词本-手环端-v7.1.25.rpk",
-      "versionCode": 829
+      "version": "7.1.26",
+      "file_name": "downloads/歌词本-手环端-v7.1.26.rpk",
+      "versionCode": 830
     },
     "xmb11": {
-      "version": "7.1.25",
-      "file_name": "downloads/歌词本-手环端-v7.1.25.rpk",
-      "versionCode": 829
+      "version": "7.1.26",
+      "file_name": "downloads/歌词本-手环端-v7.1.26.rpk",
+      "versionCode": 830
     },
     "xmb11nfc": {
-      "version": "7.1.25",
-      "file_name": "downloads/歌词本-手环端-v7.1.25.rpk",
-      "versionCode": 829
+      "version": "7.1.26",
+      "file_name": "downloads/歌词本-手环端-v7.1.26.rpk",
+      "versionCode": 830
     },
     "xmrw6": {
-      "version": "7.1.25",
-      "file_name": "downloads/歌词本-REDMI-Watch-6-v7.1.25.rpk",
-      "versionCode": 829
+      "version": "7.1.26",
+      "file_name": "downloads/歌词本-REDMI-Watch-6-v7.1.26.rpk",
+      "versionCode": 830
     }
   },
   "ext": {}

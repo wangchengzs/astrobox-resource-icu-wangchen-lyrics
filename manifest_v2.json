@@ -3,7 +3,7 @@
     "id": "icu.wangchen.lyrics",
     "restype": "quick_app",
     "name": "腕上歌词本",
-    "description": "想不想要一个专属于你的腕上歌词本？自带同步器，添加的歌太多找不到喜欢的歌没关系，可以试试搜索功能，喜欢的歌可通过本软件配套的APK自助上传到手环中，为了减少手环内存压力，rpk只内置极少数歌，大部分歌曲存在手机软件中，可通过软件自主把所有歌或者喜欢的歌上传，也支持自定义上传，只支持鸿蒙系统和安卓系统！！！目前只支持红米6和小米10和小米11。",
+    "description": "想不想要一个专属于你的腕上歌词本？自带同步器，添加的歌太多找不到喜欢的歌没关系，可以试试搜索功能，喜欢的歌可通过本软件配套的APK自助上传到手环中，为了减少手环内存压力，rpk只内置极少数歌，大部分歌曲存在手机软件中，可通过软件自主把所有歌或者喜欢的歌上传，也支持自定义上传，只支持鸿蒙系统和安卓系统！！！目前只支持红米6和小米10和小米11，小米10Pro ，小米9pro",
     "preview": [
       "media/Vela_Virtual_Device-2026-12-28-01-38-00.png",
       "media/Band11-2026-12-28-02-13-23.png",
@@ -55,6 +55,16 @@
       "version": "7.1.26",
       "file_name": "downloads/歌词本-REDMI-Watch-6-v7.1.26.rpk",
       "versionCode": 830
+    },
+    "xmb9p": {
+      "version": "7.1.27",
+      "file_name": "downloads/歌词本.rpk",
+      "versionCode": 831
+    },
+    "xmb10p": {
+      "version": "7.1.27",
+      "file_name": "downloads/歌词本.rpk",
+      "versionCode": 831
     }
   },
   "ext": {}
